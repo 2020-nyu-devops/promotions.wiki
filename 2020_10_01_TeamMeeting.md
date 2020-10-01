@@ -40,4 +40,5 @@ Finally for project management, we talked a bit about pull requests and the boxe
 - [ ] Each team member will make an issue with their user story using the template provided in our repo
 - [X] Vicky will create our first milestone, which should be applied to all our issues so far
 - [X] Ling-I will send a meeting invitation for our next meeting
+- [X] Nellie created a "technical debt" label that is yellow
 - [ ] Everyone will keep an eye on the slack to coordinate
