@@ -38,6 +38,6 @@ Finally for project management, we talked a bit about pull requests and the boxe
 
 ## Action Items
 - [ ] Each team member will make an issue with their user story using the template provided in our repo
-- [ ] Vicky will create our first milestone, which should be applied to all our issues so far
-- [ ] Ling-I will send a meeting invitation for our next meeting
+- [X] Vicky will create our first milestone, which should be applied to all our issues so far
+- [X] Ling-I will send a meeting invitation for our next meeting
 - [ ] Everyone will keep an eye on the slack to coordinate
