@@ -1,4 +1,4 @@
-# Sprint 0 Planning
+# Sprint 0 Planning: Initial Setup
 2020-10-04, all present. 
 
 Meeting goal: meet each other, assign roles for the sprint, go over project management.
