@@ -36,6 +36,13 @@ We also discussed branch naming, which we decided will be a maximum of three wor
 
 Finally for project management, we talked a bit about pull requests and the boxes to check/not to check when creating and reviewing a PR. We decided that we should allow squash + merge and edits from maintainers when creating a pull request. Each pull request will need 2 approvals/copyedit checking before merging, which we will coordinate on more when the actual programming work starts.
 
+## Terminology
+So user stories will be entirely created through GitHub issues based on our issue template, so if you hear "user story" then you should also think "issues."
+
+Sprints will correspond to GitHub milestones.
+
+The product backlog are our issues that have not been assigned to a milestone/e.g. are not a part of the work of a sprint.
+
 ## Action Items
 - [ ] Each team member will make an issue with their user story using the template provided in our repo
 - [X] Vicky will create our first milestone, which should be applied to all our issues so far
