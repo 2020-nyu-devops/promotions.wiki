@@ -8,7 +8,7 @@ Product owner: Vicky
 
 Scrum master: Nellie
 
-Scrum team: Kristin, Ling, and Sukumar
+Scrum team: Kristin, Ling-I, and Sukumar
 
 ## Work done before meeting
 * GitHub org & promotions repository created
