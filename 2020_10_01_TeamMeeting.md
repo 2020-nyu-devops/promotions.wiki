@@ -44,8 +44,8 @@ Sprints will correspond to GitHub milestones.
 The product backlog are our issues that have not been assigned to a milestone/e.g. are not a part of the work of a sprint.
 
 ## Action Items
-- [ ] Each team member will make an issue with their user story using the template provided in our repo
+- [X] Each team member will make an issue with their user story using the template provided in our repo
 - [X] Vicky will create our first milestone, which should be applied to all our issues so far
 - [X] Ling-I will send a meeting invitation for our next meeting
 - [X] Nellie created a "technical debt" label that is yellow
-- [ ] Everyone will keep an eye on the slack to coordinate
+- [X] Everyone will keep an eye on the slack to coordinate
