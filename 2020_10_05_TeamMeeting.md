@@ -26,6 +26,10 @@ Scrum team: Kristin, Ling-I, and Sukumar
 * Thursday begins the sprint & people can assign things to themselves and get going
     * everyone do minimum 2 stories but can go based on workload of individuals
 * Prof reminded us the point of the class isn't writing code but the collaborative development workflows we're learning
+* Backlog meeting is just for the scrum master and product owner to do the grooming
+* Then sprint planning meeting, dev adds story points
 
 ## Action Items
+- [ ] Kristin, Ling-I, and Sukumar meets to assign points for each story (3,5,8) and make decisions about each issue (like what database to use, etc.) and add detail to the issue via comments or direct issue editing
+- [ ] Nellie + Vicky meet to rank the stories in the icebox
 - [ ] Everyone submit the URL of this repo as the response to the first homework assignment
