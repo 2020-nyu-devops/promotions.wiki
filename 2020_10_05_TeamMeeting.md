@@ -1,5 +1,6 @@
 # Sprint 0 Planning: User Stories & Backlog
 Meeting goal: groom the stories, assign story points to all issues, set up the product backlog
+Joined by the professor this time.
 
 ## Roles for Sprint 0
 Product owner: Vicky
@@ -18,7 +19,13 @@ Scrum team: Kristin, Ling-I, and Sukumar
 * Filter ZenHub by the Milestone to work the plan
 
 ## Meeting Notes
-*
+* Stories are already groomed since we followed the issue template
+* Add detail to the issues so that when someone picks that off the list, they can execute without needing to talk to anyone else
+* Need to add story points (prof reqs 3,5,8 for s,m,l and if we don't know about it assign m)
+* Then rank them top-to-bottom in the icebox (sometimes this is done by business importance, sometimes its done because of order-of-operations and dependencies)
+* Thursday begins the sprint & people can assign things to themselves and get going
+    * everyone do minimum 2 stories but can go based on workload of individuals
+* Prof reminded us the point of the class isn't writing code but the collaborative development workflows we're learning
 
 ## Action Items
 - [ ] Everyone submit the URL of this repo as the response to the first homework assignment
